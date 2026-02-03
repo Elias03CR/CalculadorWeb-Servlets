@@ -1,0 +1,152 @@
+/* Google Font: Oxygen */
+@import url('https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap');
+
+:root{
+  --bg: #20252d;
+  --card: #161b22;
+  --green: #2acf7f;
+  --greenSoft: #91e0ba;
+  --text: #ffffff;
+  --muted: #cbd5e1;
+  --danger: #ff6b6b;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Oxygen', sans-serif;
+}
+
+body{
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.contenedor{
+  width: min(520px, 92vw);
+  margin: auto;
+  padding: 0 16px;
+}
+
+.inicio{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 30px 0;
+}
+
+.inicio h1{
+  color: var(--green);
+  font-size: 36px;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.inicio p{
+  color: var(--muted);
+  letter-spacing: 3px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.card{
+  width: 100%;
+  background-color: var(--card);
+  border: 1px solid var(--green);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.card.error{
+  border-color: var(--danger);
+}
+
+.form-grid{
+  display: grid;
+  gap: 14px;
+}
+
+.row-2{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+label{
+  display: block;
+  color: var(--greenSoft);
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+input, select{
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid var(--green);
+  border-radius: 10px;
+  padding: 14px 12px;
+  color: var(--text);
+  outline: none;
+}
+
+input::placeholder{
+  color: rgba(203,213,225,.65);
+}
+
+input:focus, select:focus{
+  box-shadow: 0 0 20px rgba(145,224,186,.25);
+}
+
+.contenedor-botones{
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.btn{
+  background-color: transparent;
+  padding: 14px 16px;
+  border: 1px solid var(--green);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .3s;
+  color: var(--text);
+  width: 100%;
+  font-weight: 700;
+  text-decoration: none; /* para links */
+  text-align: center;    /* para links */
+}
+
+.btn2{
+  background-color: var(--green);
+  color: #161b22;
+}
+
+.btn:hover{
+  box-shadow: 0 0 20px rgba(145,224,186,.55);
+}
+
+.nota{
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.resultado{
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 520px){
+  .row-2{ grid-template-columns: 1fr; }
+  .inicio h1{ font-size: 30px; }
+}

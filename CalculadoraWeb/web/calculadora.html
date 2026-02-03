@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora Web</title>
+
+  <!-- Como tu CSS está en Web Pages/ -->
+  <link rel="stylesheet" href="calculadora.css">
+</head>
+
+<body>
+  <div class="contenedor">
+    <section class="inicio">
+      <h1>Calculadora</h1>
+      <p>OPERACIONES BÁSICAS</p>
+
+      <div class="card">
+        <form class="form-grid" method="post" action="CalculadoraServlet">
+
+          <div class="row-2">
+            <div>
+              <label for="num1">Primer número</label>
+              <input type="number" step="any" id="num1" name="num1" placeholder="Ej: 10" required>
+            </div>
+
+            <div>
+              <label for="num2">Segundo número</label>
+              <input type="number" step="any" id="num2" name="num2" placeholder="Ej: 5" required>
+            </div>
+          </div>
+
+          <div>
+            <label for="op">Operación</label>
+            <select id="op" name="op" required>
+              <option value="suma">Suma</option>
+              <option value="resta">Resta</option>
+              <option value="multiplicacion">Multiplicación</option>
+              <option value="division">División</option>
+            </select>
+          </div>
+
+          <div class="contenedor-botones">
+            <button class="btn btn2" type="submit">Calcular</button>
+            <button class="btn" type="reset">Limpiar</button>
+          </div>
+
+          <p class="nota">
+            Consejo: prueba división entre 0 para ver el manejo de error.
+          </p>
+
+        </form>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
